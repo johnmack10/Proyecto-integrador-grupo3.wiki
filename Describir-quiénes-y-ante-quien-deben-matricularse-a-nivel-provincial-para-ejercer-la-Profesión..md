@@ -1,1 +1,9 @@
-completar
+En la provincia de Córdoba, Argentina, para ejercer la profesión en un hotel, generalmente se requiere cumplir con ciertos requisitos y procedimientos de registro a nivel provincial. Los profesionales que trabajan en hoteles pueden incluir gerentes generales, administradores hoteleros, chefs, personal de recepción, entre otros. 
+Quiénes deben matricularse y ante quién en la provincia de Córdoba:
+1-Administradores y gerentes hoteleros: En muchos casos, los administradores y gerentes hoteleros pueden estar sujetos a regulaciones específicas y pueden requerir una matrícula o registro profesional ante el Colegio Profesional correspondiente. En el caso de Córdoba, puede ser el Colegio de Profesionales en Turismo de la Provincia de Córdoba (COPROTUR) o alguna otra entidad gubernamental designada.
+2-Personal de hotelería y turismo: El personal que desempeña funciones relacionadas con la hotelería y el turismo, como recepcionistas, personal de limpieza, cocineros, camareros, entre otros, generalmente no requiere una matriculación específica. Sin embargo, pueden necesitar cumplir con ciertos requisitos de capacitación o certificaciones según lo establecido por la legislación laboral y las regulaciones del sector.
+3-Registros ante organismos provinciales: Además de las matriculaciones profesionales, los hoteles y el personal pueden estar sujetos a registros y permisos ante organismos provinciales encargados de la regulación y control del sector. Esto puede incluir registros de establecimientos hoteleros ante el Ministerio de Turismo de la Provincia de Córdoba u otros organismos gubernamentales relacionados.
+Es importante tener en cuenta que los requisitos específicos pueden variar dependiendo del tipo de establecimiento hotelero y del rol ocupado por el profesional. Por lo tanto, siempre es recomendable consultar con las autoridades pertinentes y obtener asesoramiento legal para asegurarse de cumplir con todos los requisitos necesarios para ejercer la profesión en un hotel en la provincia de Córdoba.
+
+
+
