@@ -1,0 +1,1 @@
+La manera de actuar de manera ética ante la decisión del cliente de reemplazar el sistema de gestión hotelera en este caso implica respetar su elección, brindar soporte durante la transición, ser transparente en las comunicaciones y mantener una actitud profesional y respetuosa hacia los colegas y competidores.
