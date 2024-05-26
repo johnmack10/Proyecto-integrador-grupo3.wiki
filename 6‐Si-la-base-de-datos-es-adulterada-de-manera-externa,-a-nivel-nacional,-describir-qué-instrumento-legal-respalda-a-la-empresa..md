@@ -1,0 +1,4 @@
+Si la base de datos es adulterada de manera externa los instrumentos legales que respaldan la empresa son:
+Ley 25.506 Protección de los Datos Personales: Donde obliga a los responsables de bases de datos a adoptar medidas técnicas y organizativas para garantizar la seguridad, confidencialidad de los datos y establecer los derechos de las persona sobre sus datos.
+Ley 26.388 Delitos Informáticos: Donde modifica el Código Penal para incluir delitos informáticos, tales como la alteración, destrucción o inhibición de datos y sistemas informáticos. 
+Ley 25.506 Firma Digital: Donde regula la validez de la firma digital y establece medidas para la protección y seguridad de la información digital.
