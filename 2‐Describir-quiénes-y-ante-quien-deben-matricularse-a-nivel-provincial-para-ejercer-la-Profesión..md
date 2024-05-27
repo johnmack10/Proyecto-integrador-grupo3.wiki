@@ -1,4 +1,5 @@
  Debe matricularse ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba.
+Quienes pueden son:
 * — Personas que posean títulos en carreras de Ciencias Informáticas que expidan las Universidades Argentinas. 
 * — Personas que posean títulos en carreras de Ciencias Informáticas expedidos por Universidades o Instituciones Profesionales extranjeras revalidados por una Universidad Argentina.
 * — Personas que posean títulos oficiales reconocidos a nivel nacional o provincial en carreras de Ciencias Informáticas de nivel terciario como mínimo, con habilitación profesional comprendida entre los conocimientos enumerados en el Artículo 10, Incisos 1,2 y 3 como mínimo. Dichos títulos son aquellos que se alcanzan con tres (3) o más años lectivos de estudio. 
