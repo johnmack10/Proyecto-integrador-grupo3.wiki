@@ -20,7 +20,7 @@ Será penado por multas en dinero que oscilarán entre diez (10) y quinientas (5
 
 4 - Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 
-    No dirigiremos ante Consejo Profesional en Ciencias Informáticas en razón de su estado profesional y en el ejercicio de su profesión, y el Tribunal Arbitral y de Disciplina entenderá y juzgará, de acuerdo a las normas de este Código, las faltas cometidas en el ejercicio de la profesión o que afecten al decoro de ésta.
+No dirigiremos ante Consejo Profesional en Ciencias Informáticas en razón de su estado profesional y en el ejercicio de su profesión, y el Tribunal Arbitral y de Disciplina entenderá y juzgará, de acuerdo a las normas de este Código, las faltas cometidas en el ejercicio de la profesión o que afecten al decoro de ésta.
 
 5 - Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
 
