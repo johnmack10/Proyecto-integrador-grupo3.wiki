@@ -59,8 +59,8 @@ Asegura la protección del software mediante derechos de autor ya que es una obr
 
 ### 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
-Este caso cuando un integrante reutiliza el código fuente de la empresa hay que revisar el contrato de trabajo de la misma y referida a nivel internacional entra en juego los derechos de **propiedad intelectual (de empleados y o colaboradores)** esta protección es avalada como por ejemplo por el Convenio de Berna y el Tratado de la OMPI sobre **Derecho de Autor entre los países miembros**. (Obviamente si el código fuente del sistema en cuestión esta registrado)  
-Otros de los puntos a tener en cuenta es los **acuerdos de confidencialidad **es una violación contractual lo que permite a la empresa realizar acciones legales.
+Este caso cuando un integrante reutiliza el código fuente de la empresa hay que revisar el contrato de trabajo de la misma y referida a nivel internacional entra en juego los derechos de **propiedad intelectual (de empleados y o colaboradores)** esta protección es avalada como por ejemplo por el Convenio de Berna y el Tratado de la OMPI sobre **Derecho de Autor entre los países miembros** . (Obviamente si el código fuente del sistema en cuestión esta registrado)  
+Otros de los puntos a tener en cuenta es los **acuerdos de confidencialidad ** es una violación contractual lo que permite a la empresa realizar acciones legales.
 Ampliando un poco más en el término de propiedad intelectual y teniendo en cuenta los **Acuerdos Bilaterales y Multilaterales:** Estos acuerdos facilitan la protección y el reconocimiento de los derechos de propiedad intelectual en diferentes jurisdicciones, permitiendo a la empresa buscar remedios legales en otros países. Ejemplos de estos acuerdos incluyen el Acuerdo sobre los Aspectos de los Derechos de Propiedad Intelectual relacionados con el Comercio (ADPIC) de la OMC.
 
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
