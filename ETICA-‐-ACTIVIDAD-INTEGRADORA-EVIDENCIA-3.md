@@ -12,7 +12,7 @@
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
--La Ley de Protección de Datos Personales en nuestro proyecto podría implementarse de la siguiente manera.
+* La Ley de Protección de Datos Personales en nuestro proyecto podría implementarse de la siguiente manera.
 A la hora de registrar huéspedes en el sistema podríamos implementar un formulario digital y seguro, asegurándonos de que la transferencia de datos esté cifrada y asegurada de que solo pueda acceder el personal autorizado.
 Luego de la reserva informar a los clientes sobre el uso y protección de sus datos personales para proceder al siguiente paso, el sistema de pago. Donde implementamos medidas de seguridad adicionales para este procesamiento.
 Por último, establecer un protocolo claro para la respuesta a problemas de seguridad, incluyendo el aviso inmediato a autoridades y a los afectados en caso de una violación de datos.
