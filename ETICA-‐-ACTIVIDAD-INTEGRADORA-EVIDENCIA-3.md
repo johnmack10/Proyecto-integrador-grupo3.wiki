@@ -1,4 +1,4 @@
-`` ### 1) Para que el programa sea parte del Registro Nacional de Software, tendríamos que seguir estos pasos:
+ ### 1) Para que el programa sea parte del Registro Nacional de Software, tendríamos que seguir estos pasos:
 
 - Dirigirnos a la Dirección Nacional De Derecho De Autor o hacerlo vía online.
 - Llenar los formularios de solicitud con los datos requeridos.
@@ -12,7 +12,7 @@
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
-* La Ley de Protección de Datos Personales en nuestro proyecto podría implementarse de la siguiente manera.
+# La Ley de Protección de Datos Personales en nuestro proyecto podría implementarse de la siguiente manera.
 A la hora de registrar huéspedes en el sistema podríamos implementar un formulario digital y seguro, asegurándonos de que la transferencia de datos esté cifrada y asegurada de que solo pueda acceder el personal autorizado.
 Luego de la reserva informar a los clientes sobre el uso y protección de sus datos personales para proceder al siguiente paso, el sistema de pago. Donde implementamos medidas de seguridad adicionales para este procesamiento.
 Por último, establecer un protocolo claro para la respuesta a problemas de seguridad, incluyendo el aviso inmediato a autoridades y a los afectados en caso de una violación de datos.
@@ -27,4 +27,5 @@ Nosotros como empresa para respaldarnos jurídicamente debemos demostrar que hem
 * Proporcionar registros que demuestren que el huésped dio su consentimiento para el tratamiento de sus datos.
 * Presentar documentación sobre las medidas de seguridad implementadas.
 * Mostrar evidencia de programas de capacitación de personal sobre la protección de datos.
-## Al hacer esto podemos demostrar el cumplimiento con la Ley y defendernos en caso de una denuncia por divulgación de datos personales.
+Al hacer esto podemos demostrar el cumplimiento con la Ley y defendernos en caso de una denuncia por divulgación de datos personales.
+
