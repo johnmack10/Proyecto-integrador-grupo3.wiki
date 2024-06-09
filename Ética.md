@@ -1,10 +1,12 @@
 Welcome to the Proyecto-integrador-grupo3 wiki!
 
-## 1 ‐ Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
+## EVIDENCIA 2
+
+### 1 ‐ Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
 
 Somos una empresa S.L. --Nos conformamos como SOCIOS, los involucrados somos: Tomás Ferrere, David Eduardo Juncos y Aldana Tissera --Como CEO: John Mackinson --Con las clausulas: aportaciones de capital, administración y representación de la sociedad, identificación de las partes, objeto social, derechos y obligaciones de los socios.
 
-## 2 ‐ Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
+### 2 ‐ Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
 * Personas que posean títulos en carreras de Ciencias Informáticas que expidan las Universidades Argentinas.
 * Personas que posean títulos en carreras de Ciencias Informáticas expedidos por Universidades o Instituciones Profesionales extranjeras revalidados por una Universidad Argentina.
