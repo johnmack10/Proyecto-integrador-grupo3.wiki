@@ -96,9 +96,9 @@ Lo primero que el usuario debe hacer es presentar una denuncia a la autoridad en
 
 Nosotros como empresa para respaldarnos jurídicamente debemos demostrar que hemos cumplido con todas las disposiciones de la ley y hemos implementado adecuadamente las medidas de seguridad necesarias como por ejemplo:
 
-    Mostrar sus políticas de privacidad y protección de datos, indicando cómo se protegen los datos personales y se obtiene el consentimiento de los huéspedes.
-    Proporcionar registros que demuestren que el huésped dio su consentimiento para el tratamiento de sus datos.
-    Presentar documentación sobre las medidas de seguridad implementadas.
-    Mostrar evidencia de programas de capacitación de personal sobre la protección de datos.
+    * Mostrar sus políticas de privacidad y protección de datos, indicando cómo se protegen los datos personales y se obtiene el consentimiento de los huéspedes.
+    * Proporcionar registros que demuestren que el huésped dio su consentimiento para el tratamiento de sus datos.
+    * Presentar documentación sobre las medidas de seguridad implementadas.
+    * Mostrar evidencia de programas de capacitación de personal sobre la protección de datos.
 
 Al hacer esto podemos demostrar el cumplimiento con la Ley y defendernos en caso de una denuncia por divulgación de datos personales.
