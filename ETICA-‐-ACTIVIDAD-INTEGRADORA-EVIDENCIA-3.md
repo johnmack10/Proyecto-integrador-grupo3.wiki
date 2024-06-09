@@ -27,4 +27,4 @@ Nosotros como empresa para respaldarnos jurídicamente debemos demostrar que hem
 * Proporcionar registros que demuestren que el huésped dio su consentimiento para el tratamiento de sus datos.
 * Presentar documentación sobre las medidas de seguridad implementadas.
 * Mostrar evidencia de programas de capacitación de personal sobre la protección de datos.
-# Al hacer esto podemos demostrar el cumplimiento con la Ley y defendernos en caso de una denuncia por divulgación de datos personales.
+## Al hacer esto podemos demostrar el cumplimiento con la Ley y defendernos en caso de una denuncia por divulgación de datos personales.
