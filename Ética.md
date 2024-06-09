@@ -20,8 +20,12 @@ Somos una empresa S.L. --Nos conformamos como SOCIOS, los involucrados somos: To
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el último año a otro Consejo Profesional en Ciencias Informáticas del país, siempre que cumplan con las condiciones exigidas en el Artículo 3, Incisos 1 al 4 de esta Ley.
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y por única vez, que acrediten fehacientemente en el artículo siguiente.
 
-## 3 . Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
+### 3 . Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
 davidjuncos@hotmail.com
 
 Será penado por multas en dinero que oscilarán entre diez (10) y quinientas (500) veces el valor del derecho de Inscripción a la matrícula.
+
+### 4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
+
+No dirigiremos ante Consejo Profesional en Ciencias Informáticas en razón de su estado profesional y en el ejercicio de su profesión, y el Tribunal Arbitral y de Disciplina entenderá y juzgará, de acuerdo a las normas de este Código, las faltas cometidas en el ejercicio de la profesión o que afecten al decoro de ésta.
 
