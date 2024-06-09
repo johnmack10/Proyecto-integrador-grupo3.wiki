@@ -26,7 +26,7 @@ Cumpliendo los pasos mencionados nuestro sistema de gestión hotelera protege ad
 
 Lo primero que el usuario debe hacer es presentar una denuncia a la autoridad encargada de supervisar y controlar el cumplimiento de la Ley 25.326. Si considera que se ha violado alguno de sus derechos establecidos por la ley mencionada, como la divulgación no autorizada de sus datos personales. 
 
-Nosotros como empresa para respaldarnos jurídicamente debemos demostrar que hemos cumplido con todas las disposiciones de la Ley y hemos implementado adecuadamente las medidas de seguridad necesarias como por ejemplo:
+Nosotros como empresa para respaldarnos jurídicamente debemos demostrar que hemos cumplido con todas las disposiciones de la ley y hemos implementado adecuadamente las medidas de seguridad necesarias como por ejemplo:
 * Mostrar sus políticas de privacidad y protección de datos, indicando cómo se protegen los datos personales y se obtiene el consentimiento de los huéspedes.
 * Proporcionar registros que demuestren que el huésped dio su consentimiento para el tratamiento de sus datos.
 * Presentar documentación sobre las medidas de seguridad implementadas.
