@@ -60,7 +60,7 @@ Asegura la protección del software mediante derechos de autor ya que es una obr
 ### 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
 Este caso cuando un integrante reutiliza el código fuente de la empresa hay que revisar el contrato de trabajo de la misma y referida a nivel internacional entra en juego los derechos de **propiedad intelectual (de empleados y o colaboradores)** esta protección es avalada como por ejemplo por el Convenio de Berna y el Tratado de la OMPI sobre **Derecho de Autor entre los países miembros** . (Obviamente si el código fuente del sistema en cuestión esta registrado)  
-Otros de los puntos a tener en cuenta es los **acuerdos de confidencialidad ** es una violación contractual lo que permite a la empresa realizar acciones legales.
+Otros de los puntos a tener en cuenta es los **acuerdos de confidencialidad** es una violación contractual lo que permite a la empresa realizar acciones legales.
 Ampliando un poco más en el término de propiedad intelectual y teniendo en cuenta los **Acuerdos Bilaterales y Multilaterales:** Estos acuerdos facilitan la protección y el reconocimiento de los derechos de propiedad intelectual en diferentes jurisdicciones, permitiendo a la empresa buscar remedios legales en otros países. Ejemplos de estos acuerdos incluyen el Acuerdo sobre los Aspectos de los Derechos de Propiedad Intelectual relacionados con el Comercio (ADPIC) de la OMC.
 
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
@@ -70,9 +70,9 @@ Intrumentos legales para respaldar serían:
 > > * Registro de Derechos de Autor: Registrar el código fuente en las oficinas de derechos de autor puede facilitar la defensa legal en caso de infracción.
 > * Acuerdos de Confidencialidad (NDA):
 > > * Non-Disclosure Agreement (NDA): Es un contrato que obliga a los firmantes a no divulgar información confidencial, incluyendo código fuente, durante y después del periodo de empleo o colaboración. Este acuerdo puede tener validez internacional dependiendo de la redacción y las leyes aplicables en los países involucrados.
-> Contrato de Trabajo o Colaboración:
+> * Contrato de Trabajo o Colaboración:
 > > * Cláusulas de Propiedad Intelectual: Los contratos laborales o de colaboración pueden incluir cláusulas específicas que establezcan que cualquier código o desarrollo realizado durante el empleo o proyecto es propiedad de la empresa. Estas cláusulas son fundamentales para prevenir la apropiación indebida de código por parte de empleados o colaboradores.
-* > > •	No Competencia y No Solicitud: Algunas jurisdicciones permiten incluir cláusulas que prohíban a los empleados competir con la empresa o solicitar a otros empleados para trabajar en proyectos similares, lo que puede ayudar a prevenir el uso indebido del código.
+> > •	No Competencia y No Solicitud: Algunas jurisdicciones permiten incluir cláusulas que prohíban a los empleados competir con la empresa o solicitar a otros empleados para trabajar en proyectos similares, lo que puede ayudar a prevenir el uso indebido del código.
 > * Leyes de Propiedad Intelectual y de Competencia Desleal:
 > > * Leyes Nacionales e Internacionales: La mayoría de los países tienen leyes que protegen los derechos de propiedad intelectual y previenen la competencia desleal. Estas leyes pueden ser invocadas para proteger el código fuente de uso no autorizado.
 > * Convenios Internacionales:
