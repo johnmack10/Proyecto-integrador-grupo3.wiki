@@ -35,3 +35,8 @@ Si otra persona del grupo reutiliza el código para fines personales sin autoriz
 ### 6‐Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 
 Si la base de datos es adulterada de manera externa los instrumentos legales que respaldan la empresa son: Ley 25.506 Protección de los Datos Personales: Donde obliga a los responsables de bases de datos a adoptar medidas técnicas y organizativas para garantizar la seguridad, confidencialidad de los datos y establecer los derechos de las persona sobre sus datos. Ley 26.388 Delitos Informáticos: Donde modifica el Código Penal para incluir delitos informáticos, tales como la alteración, destrucción o inhibición de datos y sistemas informáticos. Ley 25.506 Firma Digital: Donde regula la validez de la firma digital y establece medidas para la protección y seguridad de la información digital.
+
+7‐ Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
+
+Cuando los programadores incurren en negligencia en la provincia de Córdoba, se pueden utilizar varios instrumentos legales para abordar y remediar la situación. Estos incluyen la posibilidad de presentar una denuncia ante el Consejo Profesional de Ciencias Informáticas de la Provincia de Córdoba (CPCIPC), reclamar daños y perjuicios por incumplimiento del contrato de servicios profesionales.
+
