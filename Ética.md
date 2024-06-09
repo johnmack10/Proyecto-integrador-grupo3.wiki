@@ -21,7 +21,6 @@ Somos una empresa S.L. --Nos conformamos como SOCIOS, los involucrados somos: To
 * Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y por única vez, que acrediten fehacientemente en el artículo siguiente.
 
 ### 3 . Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.
-davidjuncos@hotmail.com
 
 Será penado por multas en dinero que oscilarán entre diez (10) y quinientas (500) veces el valor del derecho de Inscripción a la matrícula.
 
@@ -29,3 +28,6 @@ Será penado por multas en dinero que oscilarán entre diez (10) y quinientas (5
 
 No dirigiremos ante Consejo Profesional en Ciencias Informáticas en razón de su estado profesional y en el ejercicio de su profesión, y el Tribunal Arbitral y de Disciplina entenderá y juzgará, de acuerdo a las normas de este Código, las faltas cometidas en el ejercicio de la profesión o que afecten al decoro de ésta.
 
+### 5‐Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+
+Si otra persona del grupo reutiliza el código para fines personales sin autorización correspondiente de los demás integrantes, lo primero que tendríamos que hacer es reunir pruebas de la reutilización no autorizada con todos los documentos relevantes luego llevar acabo acciones legales como una denuncia ante el Consejo Profesional de Ciencias informáticas de la Provincia de Córdoba y Demanda Civil por daños y perjuicios bajo la Ley de Propiedad Intelectual.
