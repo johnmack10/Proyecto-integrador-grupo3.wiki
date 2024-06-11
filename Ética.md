@@ -107,7 +107,7 @@ su revelación. Las Partes podrán prever la renovación de dicha orden.
 > > a. a una persona presente en su territorio que comunique determinados datos
 informáticos que obren en su poder o bajo su control, almacenados en un sistemainformático o en un dispositivo de almacenamiento informático; y
 
-* Sección 3 — Jurisdicción
+> Sección 3 — Jurisdicción
 * Artículo 22 - Jurisdicción
 > 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para afirmar su jurisdicción respecto de cualquier delito previsto de conformidad con los artículos 2 a 11 del presente Convenio, cuando el delito se haya cometido:
 > * en su territorio; o
