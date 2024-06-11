@@ -66,7 +66,7 @@ Así obtendríamos un respaldo facilitando su detección, investigación y sanci
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
 Lo primero es es poner fuera de la red el servidor involucrado luego referido a instrumentos legales que respalda a la empresa a nivel internacional son en los países involucrados se regirá bajo la ley de la ciberdelincuencia según el Convenio de Budapest.
-Algunos artículos que tratan dicho delito son: Ataques a la integridad de los datos, Fraude informático, Conservación rápida de datos informáticos almacenados, Conservación y revelación parcial rápidas de los datos relativos al tráfico, Orden de presentación,
+Algunos artículos que tratan dicho delito son: Ataques a la integridad de los datos, Fraude informático, Conservación rápida de datos informáticos almacenados, Conservación y revelación parcial rápidas de los datos relativos al tráfico, Orden de presentación.
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
