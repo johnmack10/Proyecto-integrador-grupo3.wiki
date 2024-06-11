@@ -65,7 +65,7 @@ Así obtendríamos un respaldo facilitando su detección, investigación y sanci
 
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
-Instrumentos legales que respalda a la empresa a nivel internacional son requeridas por los países para abordar la ciberdelincuencia según el Convenio de Budapest.
+Lo primero es es poner fuera de la red el servidor involucrado luego referido a instrumentos legales que respalda a la empresa a nivel internacional son requeridas por los países para abordar la ciberdelincuencia según el Convenio de Budapest.
 
 Algunos artículos que tratan dicho delito son:
 
