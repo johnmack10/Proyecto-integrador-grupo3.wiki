@@ -102,6 +102,12 @@ su revelación. Las Partes podrán prever la renovación de dicha orden.
 > > * asegurar la revelación rápida a la autoridad competente de la Parte, o a una persona designada por dicha autoridad, de un volumen suficiente de datos relativos al tráfico para que dicha Parte pueda identificar tanto a los proveedores de servicios como la vía por la que la comunicación se ha transmitido.
 > 2. Los poderes y procedimientos mencionados en el presente artículo estarán sujetos a lo dispuesto en los artículos 14 y 15.
 
+* Artículo 18 — Orden de presentación
+> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para facultar a sus autoridades competentes a ordenar:
+> > a. a una persona presente en su territorio que comunique determinados datos
+informáticos que obren en su poder o bajo su control, almacenados en un sistemainformático o en un dispositivo de almacenamiento informático; y
+
+
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
 La Ley de Protección de Datos Personales en nuestro proyecto podría implementarse de la siguiente manera.
