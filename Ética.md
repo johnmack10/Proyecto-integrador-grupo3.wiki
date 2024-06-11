@@ -69,52 +69,26 @@ Budapest, 23.X1.2001
 
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
-CONVENIO SOBRE LA CIBERDELINCUENCIA
-Budapest, 23.X1.2001
+Instrumentos legales que respalda a la empresa a nivel internacional son requeridas por los países para abordar la ciberdelincuencia según el Convenio de Budapest.
+
+Algunos artículos que tratan dicho delito son:
 
 * Artículo 4 - Ataques a la integridad de los datos
-> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias
-para tipificar como delito en su derecho interno todo acto deliberado e ilegítimo que
-dañe, borre, deteriore, altere o suprima datos informáticos.
-> 2.  Las Partes podrán reservarse el derecho a exigir que los actos definidos en el párrafo 1
-comporten daños graves.
+Cada país implementa leyes sobre lo delitos en acciones que dañe, borre, deteriore, altere o suprima datos informáticos. 
 
 * Artículo 8 - Fraude informático
-Las Partes adoptarán las medidas legislativas o de otro tipo que resulten necesarias para
-tipificar como delito en su derecho interno los actos deliberados e ilegítimos que causen
-perjuicio patrimonial a otra persona mediante:
-> 1. la introducción, alteración, borrado o supresión de datos informáticos.
-> 2. cualquier interferencia en el funcionamiento de un sistema informático.
-con la intención, dolosa o delictiva, de obtener de forma ilegítima un beneficio
-económico para uno mismo o para otra persona.
+Los países deben legislar para criminalizar los actos intencionales e ilegales que causen daño patrimonial mediante la manipulación de datos informáticos o la interferencia con sistemas informáticos, con el objetivo de obtener un beneficio económico indebido.
 
 * Artículo 16 - Conservación rápida de datos informáticos almacenados
-(es una práctica esencial para la protección de datos, cumplimiento normativo y apoyo en investigaciones legales, asegurando que los datos críticos estén disponibles y sean íntegros cuando se necesiten.)
-> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para permitir a sus autoridades competentes ordenar o imponer de otro modo la conservación rápida de datos electrónicos específicos, incluidos los datos relativos al tráfico, almacenados por medio de un sistema informático, en particular cuando existan motivos para creer que dichos datos son particularmente susceptibles de pérdida o de modificación.
-> 2. Cuando una Parte aplique lo dispuesto en el párrafo 1 anterior por medio de una orden impartida a una persona de que conserve determinados datos almacenados que se encuentren en poder o bajo el control de esa persona, la Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para obligar a dicha persona a conservar y a proteger la integridad de los datos durante el tiempo necesario, hasta un máximo de noventa días, con el fin de que las autoridades competentes puedan obtener
-su revelación. Las Partes podrán prever la renovación de dicha orden.
-> 3. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para obligar a la persona que custodia los datos o a otra persona encargada de su conservación a mantener en secreto la ejecución de dichos procedimientos durante el tiempo previsto en su derecho interno.
-> 4. Los poderes y procedimientos mencionados en el presente artículo estarán sujetos a lo dispuesto en los artículos 14 y 15.
+Cada país debe permitir que las autoridades ordenen la conservación rápida de datos específicos, especialmente cuando estos datos son susceptibles de pérdida o modificación. La conservación puede ser ordenada por hasta noventa días, con posibilidad de renovación, y se debe mantener en secreto.
 
 * Artículo 17 - Conservación y revelación parcial rápidas de los datos relativos al tráfico
-> 1. Con el fin de garantizar la conservación de los datos relativos al tráfico, en aplicación del artículo 16, cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para:
-> > * garantizar la conservación rápida de los datos relativos al tráfico, ya sean uno o varios los proveedores de servicios que hayan participado en la transmisión de dicha comunicación; y.
-> > * asegurar la revelación rápida a la autoridad competente de la Parte, o a una persona designada por dicha autoridad, de un volumen suficiente de datos relativos al tráfico para que dicha Parte pueda identificar tanto a los proveedores de servicios como la vía por la que la comunicación se ha transmitido.
-> 2. Los poderes y procedimientos mencionados en el presente artículo estarán sujetos a lo dispuesto en los artículos 14 y 15.
+Para asegurar la preservación de los datos de tráfico, los países deben adoptar medidas para:
 
-* Artículo 18 — Orden de presentación
-> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para facultar a sus autoridades competentes a ordenar:
-> > a. a una persona presente en su territorio que comunique determinados datos
-informáticos que obren en su poder o bajo su control, almacenados en un sistemainformático o en un dispositivo de almacenamiento informático; y
+> Garantizar la conservación rápida de estos datos, independientemente del número de proveedores de servicios involucrados.
 
-> Sección 3 — Jurisdicción
-* Artículo 22 - Jurisdicción
-> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para afirmar su jurisdicción respecto de cualquier delito previsto de conformidad con los artículos 2 a 11 del presente Convenio, cuando el delito se haya cometido:
-> * en su territorio; o
-> * bordo de un buque que enarbole su pabellón; o
-> * bordo de una aeronave matriculada según sus leyes; o
-> * por uno de sus nacionales, si el delito es susceptible de sanción penal en el lugar en el que se cometió o si ningún Estado tiene competencia territorial respecto del mismo.
-
+* Artículo 18 - Orden de presentación
+Cada país debe facultar a sus autoridades para ordenar a una persona en su territorio que entregue datos informáticos específicos que estén bajo su control.
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
