@@ -59,13 +59,9 @@ Asegura la protección del software mediante derechos de autor ya que es una obr
 
 ### 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
-CONVENIO SOBRE LA CIBERDELINCUENCIA
-Budapest, 23.X1.2001
-* Artículo 5 - Ataques a la integridad del sistema.
-> * Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para tipificar como delito en su derecho interno la obstaculización grave, deliberada e ilegítima del funcionamiento de un sistema informático mediante la introducción, transmisión, daño, borrado, deterioro, alteración o supresión de datos informáticos.
-
-* Artículo 10 - Delitos relacionados con infracciones de la propiedad intelectual y de los derechos afines
-> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para tipificar como delito en su derecho interno las infracciones de la propiedad intelectual que defina su legislación, de conformidad con las obligaciones que haya contraído en aplicación del Acta de París de 24 de julio de 1971, por la cual se revisó el Convenio de Berna para la protección de las obras literarias y artísticas, del Acuerdo sobre los aspectos de los derechos de propiedad intelectual relacionados con el comercio y del Tratado de la OMPI sobre Derecho de Autor, a excepción de cualquier derecho moral otorgado por dichos Convenios, cuando tales actos se cometan deliberadamente, a escala comercial y por medio de un sistema informático.
+Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, lo primero que deberíamos hacer es detectar y aislar a la persona del proyecto.
+Luego si no hubo solución interna deberíamos recurrir al convenio de Budapest como instrumento legal(ej: Ataques a la integridad del sistema, Delitos relacionados con infracciones de la propiedad intelectual), para prevenir los actos que pongan en peligro la confidencialidad, la integridad y la disponibilidad de los sistemas.
+Así obtendríamos un respaldo facilitando su detección, investigación y sanción, tanto a nivel nacional como internacional y permitiendo una cooperación internacional rápida y fiable
 
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
