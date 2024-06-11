@@ -59,12 +59,23 @@ Asegura la protección del software mediante derechos de autor ya que es una obr
 
 ### 3) Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
-
-### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 CONVENIO SOBRE LA CIBERDELINCUENCIA
 Budapest, 23.X1.2001
 * Artículo 5 - Ataques a la integridad del sistema
 Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para tipificar como delito en su derecho interno la obstaculización grave, deliberada e ilegítima del funcionamiento de un sistema informático mediante la introducción, transmisión, daño, borrado, deterioro, alteración o supresión de datos informáticos.
+
+### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
+
+CONVENIO SOBRE LA CIBERDELINCUENCIA
+Budapest, 23.X1.2001
+
+> Artículo 4 - Ataques a la integridad de los datos
+> * 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias
+para tipificar como delito en su derecho interno todo acto deliberado e ilegítimo que
+dañe, borre, deteriore, altere o suprima datos informáticos.
+> * 2.Las Partes podrán reservarse el derecho a exigir que los actos definidos en el párrafo 1
+comporten daños graves.
+
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
 La Ley de Protección de Datos Personales en nuestro proyecto podría implementarse de la siguiente manera.
