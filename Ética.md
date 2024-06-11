@@ -80,8 +80,8 @@ comporten daños graves.
 Las Partes adoptarán las medidas legislativas o de otro tipo que resulten necesarias para
 tipificar como delito en su derecho interno los actos deliberados e ilegítimos que causen
 perjuidio patrimonial a otra persona mediante:
-> a. la introducción, alteración, borrado o supresión de datos informáticos;
-> b. cualquier interferencia en el funcionamiento de un sistema informático,
+> a. La introducción, alteración, borrado o supresión de datos informáticos.
+> b. Cualquier interferencia en el funcionamiento de un sistema informático.
 con la intención, dolosa o delictiva, de obtener de forma ilegítima un beneficio
 económico para uno mismo o para otra persona.
 
