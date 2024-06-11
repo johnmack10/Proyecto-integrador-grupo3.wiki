@@ -107,6 +107,14 @@ su revelación. Las Partes podrán prever la renovación de dicha orden.
 > > a. a una persona presente en su territorio que comunique determinados datos
 informáticos que obren en su poder o bajo su control, almacenados en un sistemainformático o en un dispositivo de almacenamiento informático; y
 
+* Sección 3 — Jurisdicción
+* Artículo 22 - Jurisdicción
+> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias para afirmar su jurisdicción respecto de cualquier delito previsto de conformidad con los artículos 2 a 11 del presente Convenio, cuando el delito se haya cometido:
+>  a) en su territorio; o
+>  b) bordo de un buque que enarbole su pabellón; o
+>  c) bordo de una aeronave matriculada según sus leyes; o
+>  d) por uno de sus nacionales, si el delito es susceptible de sanción penal en el lugar en el que se cometió o si ningún Estado tiene competencia territorial respecto del mismo.
+
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
