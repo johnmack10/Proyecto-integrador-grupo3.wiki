@@ -70,11 +70,20 @@ CONVENIO SOBRE LA CIBERDELINCUENCIA
 Budapest, 23.X1.2001
 
 * Artículo 4 - Ataques a la integridad de los datos
->1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias
+> 1. Cada Parte adoptará las medidas legislativas y de otro tipo que resulten necesarias
 para tipificar como delito en su derecho interno todo acto deliberado e ilegítimo que
 dañe, borre, deteriore, altere o suprima datos informáticos.
->2.  Las Partes podrán reservarse el derecho a exigir que los actos definidos en el párrafo 1
+> 2.  Las Partes podrán reservarse el derecho a exigir que los actos definidos en el párrafo 1
 comporten daños graves.
+
+* Artículo 8 - Fraude informático
+Las Partes adoptarán las medidas legislativas o de otro tipo que resulten necesarias para
+tipificar como delito en su derecho interno los actos deliberados e ilegítimos que causen
+perjuidio patrimonial a otra persona mediante:
+> a. la introducción, alteración, borrado o supresión de datos informáticos;
+> b. cualquier interferencia en el funcionamiento de un sistema informático,
+con la intención, dolosa o delictiva, de obtener de forma ilegítima un beneficio
+económico para uno mismo o para otra persona.
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
