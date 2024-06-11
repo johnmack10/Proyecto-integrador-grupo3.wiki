@@ -65,26 +65,8 @@ Así obtendríamos un respaldo facilitando su detección, investigación y sanci
 
 ### 4) - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 
-Lo primero es es poner fuera de la red el servidor involucrado luego referido a instrumentos legales que respalda a la empresa a nivel internacional son requeridas por los países para abordar la ciberdelincuencia según el Convenio de Budapest.
-
-Algunos artículos que tratan dicho delito son:
-
-* Artículo 4 - Ataques a la integridad de los datos
-Cada país implementa leyes sobre lo delitos en acciones que dañe, borre, deteriore, altere o suprima datos informáticos. 
-
-* Artículo 8 - Fraude informático
-Los países deben legislar para criminalizar los actos intencionales e ilegales que causen daño patrimonial mediante la manipulación de datos informáticos o la interferencia con sistemas informáticos, con el objetivo de obtener un beneficio económico indebido.
-
-* Artículo 16 - Conservación rápida de datos informáticos almacenados
-Cada país debe permitir que las autoridades ordenen la conservación rápida de datos específicos, especialmente cuando estos datos son susceptibles de pérdida o modificación. La conservación puede ser ordenada por hasta noventa días, con posibilidad de renovación, y se debe mantener en secreto.
-
-* Artículo 17 - Conservación y revelación parcial rápidas de los datos relativos al tráfico
-Para asegurar la preservación de los datos de tráfico, los países deben adoptar medidas para:
-
-> Garantizar la conservación rápida de estos datos, independientemente del número de proveedores de servicios involucrados.
-
-* Artículo 18 - Orden de presentación
-Cada país debe facultar a sus autoridades para ordenar a una persona en su territorio que entregue datos informáticos específicos que estén bajo su control.
+Lo primero es es poner fuera de la red el servidor involucrado luego referido a instrumentos legales que respalda a la empresa a nivel internacional son en los países involucrados se regirá bajo la ley de la ciberdelincuencia según el Convenio de Budapest.
+Algunos artículos que tratan dicho delito son: Ataques a la integridad de los datos, Fraude informático, Conservación rápida de datos informáticos almacenados, Conservación y revelación parcial rápidas de los datos relativos al tráfico, Orden de presentación,
 
 ### 5) Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.
 
